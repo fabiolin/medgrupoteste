@@ -1,5 +1,6 @@
 using Medgrupo.API.DTOs.Contato;
 using Medgrupo.Domain.Entities;
+using Medgrupo.Domain.Extensions;
 using Medgrupo.Persistence.Context;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -51,8 +52,20 @@ namespace Medgrupo.API.Controllers
                     return NotFound($"Contato com ID {id} não encontrado");
                 }
 
+                var response = new ContatoResponseDto
+                {
+                    Id = contato.Id,
+                    Nome = contato.Nome,
+                    DataNascimento = contato.DataNascimento,
+                    Sexo = contato.Sexo,
+                    Idade = contato.DataNascimento.CalcularIdade(),
+                    CreatedAt = contato.CreatedAt,
+                    UpdatedAt = contato.UpdatedAt
+                };
+
                 _logger.LogInformation("Contato encontrado: {Id}", id);
-                return Ok(contato);
+
+                return Ok(response);
             }
             catch (Exception ex)
             {

@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using Medgrupo.API.Validators;
+    using System.ComponentModel.DataAnnotations;
 
 namespace Medgrupo.API.DTOs.Contato
 {
@@ -9,6 +10,7 @@ namespace Medgrupo.API.DTOs.Contato
         public string Nome { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "A data de nascimento é obrigatória")]
+        [ValidBirthDate]
         public DateOnly DataNascimento { get; set; }
 
         [Required(ErrorMessage = "O sexo é obrigatório")]
