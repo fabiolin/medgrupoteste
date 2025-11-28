@@ -1,0 +1,246 @@
+## Ignore Visual Studio temporary files, build results, and
+gcm/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## Pacotes gerados pelo Bundler
+/COI.Web.Mvc/wwwroot/bundler/
+/COI.Web.Api/Properties/launchSettings.json
+/COI.Web.Mvc/Properties/launchSettings.json
+*launchSettings.json
+
+COI.Web.Mvc/wwwroot/css/fontawesome-pro-5.11.2/allv4.min.css
+/COI.Web.Mvc/wwwroot/css/fontawesome-pro-5.11.2/allv4.min.css
+
+# Visual Studio 2015 cache/options directory
+.vs/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUNIT
+*.VisualState.xml
+TestResult.xml
+
+# Build Results of an ATL Project
+[Dd]ebugPS/
+[Rr]eleasePS/
+dlldata.c
+
+# DNX
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# node package manager
+package-lock.json
+yarn.lock
+
+*_i.c
+*_p.c
+*_i.h
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# TFS 2012 Local Workspace
+$tf/
+
+# Guidance Automation Toolkit
+*.gpState
+
+
+# MightyMoose
+*.mm.*
+AutoTest.Net/
+
+# Web workbench (sass)
+.sass-cache/
+
+# Installshield output folder
+[Ee]xpress/
+
+
+# Publish Web Output
+*.[Pp]ublish.xml
+*.azurePubxml
+# TODO: Comment the next line if you want to checkin your web deploy settings
+# but database connection strings (with potential passwords) will be unencrypted
+#*.pubxml
+*.publishproj
+
+# Microsoft Azure Web App publish settings. Comment the next line if you want to
+# checkin your Azure Web App publish settings, but sensitive information contained
+# in these scripts will be unencrypted
+PublishScripts/
+
+# NuGet Packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target.
+!**/packages/build/
+# Uncomment if necessary however generally it will be regenerated when needed
+#!**/packages/repositories.config
+# NuGet v3's project.json files produces more ignoreable files
+*.nuget.props
+*.nuget.targets
+
+# Microsoft Azure Build Output
+csx/
+*.build.csdef
+
+# Microsoft Azure Emulator
+ecf/
+rcf/
+
+# Windows Store app package directories and files
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_pkginfo.txt
+
+# Visual Studio cache files
+# files ending in .cache can be ignored
+*.[Cc]ache
+# but keep track of directories ending in .cache
+!*.[Cc]ache/
+
+# Others
+ClientBin/
+~$*
+*~
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+node_modules/
+orleans.codegen.cs
+
+# Since there are multiple workflows, uncomment next line to ignore bower_components
+# (https://github.com/github/gitignore/pull/1529#issuecomment-104372622)
+#bower_components/
+
+# RIA/Silverlight projects
+Generated_Code/
+
+# Backup & report files from converting an old project file
+# to a newer Visual Studio version. Backup files are not needed,
+# because we have git ;-)
+_UpgradeReport_Files/
+Backup*/
+UpgradeLog*.XML
+UpgradeLog*.htm
+
+# SQL Server files
+*.mdf
+*.ldf
+
+# Business Intelligence projects
+*.rdl.data
+*.bim.layout
+*.bim_*.settings
+
+# Microsoft Fakes
+FakesAssemblies/
+
+# GhostDoc plugin setting file
+*.GhostDoc.xml
+
+# Node.js Tools for Visual Studio
+.ntvs_analysis.dat
+
+# Visual Studio 6 build log
+*.plg
+
+# Visual Studio 6 workspace options file
+*.opt
+
+# Visual Studio LightSwitch build output
+**/*.HTMLClient/GeneratedArtifacts
+**/*.DesktopClient/GeneratedArtifacts
+**/*.DesktopClient/ModelManifest.xml
+**/*.Server/GeneratedArtifacts
+**/*.Server/ModelManifest.xml
+_Pvt_Extensions
+
+# Paket dependency manager
+.paket/paket.exe
+paket-files/
+
+*.pyc
+
+/COI.Web/Properties/PublishProfiles
+/COI.Pouchdb.Server/_users
+/COI.Pouchdb.Server/_replicator
+/COI.Pouchdb.Server/taloes
+/COI.Pouchdb.Server/talao_para_aceites
+/COI.Pouchdb.Server/recebimentos
+/COI.Pouchdb.Server/pouch__all_dbs__
+/COI.Pouchdb.Server/policiais
+/COI.Pouchdb.Server/notificacoes
+/COI.Pouchdb.Server/notificacao_dispositivos
+/COI.Pouchdb.Server/monitoramentos
+/COI.Pouchdb.Server/equipe_policiais
+/COI.Pouchdb.Server/equipes
+/COI.Pouchdb.Server/dispositivos
+/COI.Pouchdb.Server/changes
+/COI.Pouchdb.Server/aceites-mrview-da3bba5083c3daac86a8c352d88bed27
+/COI.Pouchdb.Server/aceites
+
+/COI.Web.Mvc/wwwroot/css/wmb.min.css
+/COI.Web.Mvc/wwwroot/css/quasar.min.css
+/COI.Web.Mvc/wwwroot/css/normalize.min.css
+/COI.Web.Mvc/wwwroot/css/libs.minimal.min.css
+/COI.Web.Mvc/wwwroot/css/fontello.min.css
+/COI.Web.Mvc/wwwroot/css/Cecom.all.min.css
+/COI.Web.Mvc/wwwroot/js/COI.all.min.js
+/COI.Web.Mvc/wwwroot/css/fontawesome-pro-5.11.2/allv4.min.css
+/COI.Web.Mvc/wwwroot/PdfTemp/*.pdf
+/COI.Test/StaticFile/*.pdf

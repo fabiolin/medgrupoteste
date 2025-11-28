@@ -1,0 +1,6 @@
+@Medgrupo.API_HostAddress = http://localhost:5185
+
+GET {{Medgrupo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

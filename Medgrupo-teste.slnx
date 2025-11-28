@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Medgrupo.Application/Medgrupo.Application.csproj" />
+    <Project Path="Medgrupo.Domain/Medgrupo.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Medgrupo.Persistence/Medgrupo.Persistence.csproj" />
+    <Project Path="Medgrupo.Services/Medgrupo.Services.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Medgrupo.API/Medgrupo.API.csproj" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="Medgrupo.Test/Medgrupo.Test.csproj" Id="b77bf9d5-e239-4b60-9a39-cf53d1fa44ff" />
+  </Folder>
+</Solution>
